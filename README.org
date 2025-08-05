@@ -1,5 +1,5 @@
 * VIC20 HDMI Expansion Cartridge
 Full memory expansion cartridge with HDMI output that shadows the 6561 ("VIC") video output.
 
-- FMC_LPC_Breakout: Proof-of-concept ("POC") bringup board (video only)
+- FMC_Breakout: Proof-of-concept ("POC") bringup board (video only)
 - VIC20_Cartridge:   VIC20 cartridge compatible board (video and ram expansion)
