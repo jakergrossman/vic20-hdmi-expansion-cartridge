@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "vic20_hdmi_cart")(type "KiCad")(uri "${KIPRJMOD}/vic20_hdmi_cart.pretty")(options "")(descr ""))
+)

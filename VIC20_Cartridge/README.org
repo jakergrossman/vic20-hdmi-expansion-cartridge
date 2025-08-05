@@ -1,0 +1,12 @@
+* VIC20_Cartridge
+Full-featured VIC20 cartridge-compatible board supporting the maximum VIC20 RAM
+expansion and HDMI output. The onboard FPGA sniffs the VIC20 data bus to mirror
+the state of the 6561 and video RAM and uses that information to drive an HDMI-
+compatible output using the TFP410 IC.
+
+** TODO Software
+The FPGA contains a soft-core RISC-V processor to perform housekeeping tasks.
+This folder contains the software sources used in the cartridge.
+
+** TODO Hardware
+This folder contains the electrical and mechanical hardware design files.

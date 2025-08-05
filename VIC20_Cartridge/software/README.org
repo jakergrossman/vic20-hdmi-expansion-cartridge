@@ -1,0 +1,2 @@
+* Software
+Software sources for the soft-core RISC-V housekeeping processor

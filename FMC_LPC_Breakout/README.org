@@ -1,0 +1,8 @@
+* FMC_LPC_Breakout
+Proof-of-concept breakout card for the VIC20 cartridge port utilizing an industry-standard
+Low Pin Count ("LPC") FPGA Mezzanine Card ("FMC") to interface with an FPGA.
+- bring out all signals from the cartridge port (even those unused by the final design),
+  and route them through bi-directional level shifters to convert the VIC20s 5V signalling
+  to 1.8V for directly interfacing with the FPGA.
+- 1 HDMI/DVI compatible output from the FPGA
+- 1 HDMI/DVI compatible output from the TFP410 IC
